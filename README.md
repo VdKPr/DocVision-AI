@@ -100,15 +100,3 @@ DocVision-AI/
 ## Built With
 
 This project was built as part of my transition into Multimodal AI Engineering, combining my background in physics-informed machine learning (M.Tech thesis at IIT Bombay) with modern GenAI tools and frameworks.
-
-## Author
-
-**Varad Pawar**
-- M.Tech, Mechanical Engineering (Manufacturing), IIT Bombay
-- GATE 2024 Engineering Sciences — AIR 208
-- LinkedIn: https://linkedin.com/in/varadkpawar
-- GitHub: https://github.com/VdKPr
-
-## License
-
-MIT License — free to use, modify, and distribute.
